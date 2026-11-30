@@ -1,3 +1,7 @@
-<h1><%= message %></h1>
-<h2><%= error.status %></h2>
-<pre><%= error.stack %></pre>
+<%- include('partials/header') %>
+<div class="alert alert-danger">
+  <h4><%= message %></h4>
+  <pre><%= error.status %> <%= error.stack %></pre>
+</div>
+<a href="/" class="btn btn-primary">Back to Home</a>
+<%- include('partials/footer') %>

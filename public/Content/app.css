@@ -1,0 +1,13 @@
+/* app.css - my own styles on top of Bootstrap */
+body { background: #f4f7fa; color: #1f2d3d; }
+.directory-nav { background: #ffffff; border-bottom: 3px solid #0d9488; }
+.directory-nav .nav-link { color: #1f2d3d; }
+.directory-nav .nav-link:hover { color: #0d9488; }
+.navbar-brand { color: #0d9488 !important; }
+.btn-primary { background: #0d9488; border-color: #0d9488; }
+.btn-primary:hover { background: #0f766e; border-color: #0f766e; }
+.btn-outline-primary { color: #0d9488; border-color: #0d9488; }
+.btn-outline-primary:hover { background: #0d9488; border-color: #0d9488; }
+.splash { padding: 5rem 1rem; background: #ffffff; border-radius: 1rem; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+.splash-icon { font-size: 4rem; color: #0d9488; margin-bottom: 1rem; }
+.directory-footer { background: #1f2d3d; color: #cbd5e1; }

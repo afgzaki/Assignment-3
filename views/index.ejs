@@ -1,11 +1,9 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title><%= title %></title>
-    <link rel='stylesheet' href='/stylesheets/style.css' />
-  </head>
-  <body>
-    <h1><%= title %></h1>
-    <p>Welcome to <%= title %></p>
-  </body>
-</html>
+<%- include('partials/header') %>
+<section class="splash text-center">
+  <i class="fa-solid fa-graduation-cap splash-icon"></i>
+  <h1 class="display-5 fw-bold">Assignment Tracker</h1>
+  <p class="lead">A simple online directory to keep every course assignment, due date and status in one place.</p>
+  <a href="/assignments" class="btn btn-primary btn-lg me-2"><i class="fa-solid fa-table-list"></i> View Directory</a>
+  <a href="/assignments/add" class="btn btn-outline-primary btn-lg"><i class="fa-solid fa-plus"></i> Add Assignment</a>
+</section>
+<%- include('partials/footer') %>

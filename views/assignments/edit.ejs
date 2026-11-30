@@ -1,0 +1,32 @@
+<%- include('../partials/header') %>
+<h2 class="mb-3">Edit Assignment</h2>
+<div class="card shadow-sm"><div class="card-body">
+  <form action="/assignments/edit/<%= assignment._id %>" method="POST">
+    <div class="row g-3">
+      <div class="col-md-6"><label class="form-label" for="course">Course</label>
+        <input class="form-control" id="course" name="course" value="<%= assignment.course %>" required></div>
+      <div class="col-md-6"><label class="form-label" for="title">Title</label>
+        <input class="form-control" id="title" name="title" value="<%= assignment.title %>" required></div>
+      <div class="col-md-4"><label class="form-label" for="dueDate">Due date</label>
+        <input type="date" class="form-control" id="dueDate" name="dueDate"
+               value="<%= assignment.dueDate ? assignment.dueDate.toISOString().substring(0, 10) : '' %>" required></div>
+      <div class="col-md-4"><label class="form-label" for="status">Status</label>
+        <select class="form-select" id="status" name="status">
+          <% ['Not Started', 'In Progress', 'Completed'].forEach(function(s) { %>
+            <option <%= assignment.status === s ? 'selected' : '' %>><%= s %></option>
+          <% }) %>
+        </select></div>
+      <div class="col-md-4"><label class="form-label" for="priority">Priority</label>
+        <select class="form-select" id="priority" name="priority">
+          <% ['Low', 'Medium', 'High'].forEach(function(p) { %>
+            <option <%= assignment.priority === p ? 'selected' : '' %>><%= p %></option>
+          <% }) %>
+        </select></div>
+    </div>
+    <div class="mt-4">
+      <button type="submit" class="btn btn-primary"><i class="fa-solid fa-floppy-disk"></i> Update</button>
+      <a href="/assignments" class="btn btn-outline-secondary">Cancel</a>
+    </div>
+  </form>
+</div></div>
+<%- include('../partials/footer') %>
