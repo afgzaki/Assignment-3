@@ -1,13 +1,16 @@
+<%# Shared header: head tags and navigation, included at the top of every page. %>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><%= title %> | Assignment Tracker</title>
-  <!-- Bootstrap and Font Awesome come from node_modules (lecture: express.static on node_modules) -->
+  <!-- 3rd party stylesheets (installed with npm, served from node_modules as in the lecture):
+       Bootstrap 5 - https://getbootstrap.com
+       Font Awesome Free - https://fontawesome.com
+       My own CSS is in /Content/app.css -->
   <link rel="stylesheet" href="/bootstrap/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="/@fortawesome/fontawesome-free/css/all.min.css">
-  <!-- my own stylesheet -->
   <link rel="stylesheet" href="/Content/app.css">
 </head>
 <body>
